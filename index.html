@@ -1,1022 +1,227 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Anshika Bhadani | Digital Marketing Portfolio</title>
+<meta name="description" content="Digital Marketing Portfolio of Anshika Bhadani">
 
-<meta name="description" content="Anshika Bhadani's professional digital marketing portfolio showcasing SEO, social media marketing, Google Ads, Meta Ads, analytics and creative skills.">
-
-<meta name="theme-color" content="#ffffff">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --primary: #2563eb;
-  --secondary: #0f172a;
-  --text: #334155;
-  --muted: #64748b;
-  --light: #f5f8ff;
-  --white: #ffffff;
-  --border: #e5eaf3;
-  --shadow: 0 15px 45px rgba(30, 64, 175, .08);
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: 'DM Sans', sans-serif;
-  color: var(--text);
-  background: var(--white);
-  line-height: 1.7;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-.container {
-  width: min(1120px, 90%);
-  margin: auto;
-}
-
-section {
-  padding: 90px 0;
-  scroll-margin-top: 80px;
-}
-
-.section-label {
-  color: var(--primary);
-  font-size: 13px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  margin-bottom: 12px;
-}
-
-.section-title {
-  font-family: 'Manrope', sans-serif;
-  font-size: clamp(29px, 4vw, 42px);
-  color: var(--secondary);
-  line-height: 1.25;
-  margin-bottom: 15px;
-}
-
-.section-desc {
-  max-width: 650px;
-  color: var(--muted);
-  margin-bottom: 42px;
-}
-
-/* NAVBAR */
-
-header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background: rgba(255,255,255,.95);
-  backdrop-filter: blur(15px);
-  border-bottom: 1px solid var(--border);
-}
-
-nav {
-  min-height: 76px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.logo {
-  font-family: 'Manrope', sans-serif;
-  font-size: 23px;
-  font-weight: 800;
-  color: var(--secondary);
-}
-
-.logo span {
-  color: var(--primary);
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 28px;
-  list-style: none;
-}
-
-.nav-links a {
-  font-size: 14px;
-  font-weight: 600;
-  transition: .3s;
-}
-
-.nav-links a:hover {
-  color: var(--primary);
-}
-
-.nav-btn {
-  background: var(--primary);
-  color: white !important;
-  padding: 11px 19px;
-  border-radius: 8px;
-}
-
-.menu-btn {
-  display: none;
-  border: 0;
-  background: none;
-  font-size: 28px;
-  cursor: pointer;
-  color: var(--secondary);
-}
-
-/* BUTTONS */
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 14px 23px;
-  border-radius: 8px;
-  font-weight: 700;
-  font-size: 14px;
-  transition: .3s;
-}
-
-.btn-primary {
-  background: var(--primary);
-  color: white;
-  box-shadow: 0 8px 20px rgba(37,99,235,.18);
-}
-
-.btn-primary:hover {
-  background: #1d4ed8;
-  transform: translateY(-3px);
-}
-
-.btn-outline {
-  border: 1px solid #cbd5e1;
-  color: var(--secondary);
-  background: white;
-}
-
-.btn-outline:hover {
-  border-color: var(--primary);
-  color: var(--primary);
-  transform: translateY(-3px);
-}
-
-/* HERO */
-
-.hero {
-  padding: 100px 0 90px;
-  background:
-    radial-gradient(circle at 85% 20%, #e0ebff 0, transparent 32%),
-    linear-gradient(135deg, #ffffff, #f5f8ff);
-  overflow: hidden;
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.3fr .7fr;
-  align-items: center;
-  gap: 65px;
-}
-
-.available {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  background: #ecfdf5;
-  color: #047857;
-  padding: 8px 14px;
-  border-radius: 30px;
-  font-size: 12px;
-  font-weight: 700;
-  margin-bottom: 25px;
-}
-
-.dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #10b981;
-}
-
-.hero h1 {
-  font-family: 'Manrope', sans-serif;
-  font-size: clamp(39px, 5.5vw, 66px);
-  line-height: 1.13;
-  color: var(--secondary);
-  letter-spacing: -2px;
-  margin-bottom: 20px;
-}
-
-.hero h1 span {
-  color: var(--primary);
-}
-
-.hero-text {
-  font-size: 17px;
-  max-width: 570px;
-  color: var(--muted);
-  margin-bottom: 30px;
-}
-
-.hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-}
-
-.hero-note {
-  margin-top: 35px;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.profile-card {
-  background: white;
-  border: 1px solid var(--border);
-  padding: 25px;
-  border-radius: 22px;
-  box-shadow: var(--shadow);
-  position: relative;
-}
-
-.profile-visual {
-  height: 300px;
-  border-radius: 16px;
-  background: linear-gradient(145deg,#dbeafe,#eff6ff,#e0e7ff);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  overflow: hidden;
-}
-
-.initials {
-  width: 150px;
-  height: 150px;
-  border-radius: 50%;
-  background: linear-gradient(135deg,#2563eb,#60a5fa);
-  color: white;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: 'Manrope',sans-serif;
-  font-size: 52px;
-  font-weight: 800;
-  box-shadow: 0 20px 50px rgba(37,99,235,.25);
-}
-
-.profile-caption {
-  text-align: center;
-  padding-top: 20px;
-}
-
-.profile-caption h3 {
-  color: var(--secondary);
-  font-size: 19px;
-}
-
-.profile-caption p {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-/* ABOUT */
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 55px;
-  align-items: center;
-}
-
-.about-box {
-  background: var(--light);
-  padding: 35px;
-  border-radius: 18px;
-  border: 1px solid var(--border);
-}
-
-.about-box h3 {
-  color: var(--secondary);
-  font-size: 23px;
-  margin-bottom: 15px;
-}
-
-.about-box p {
-  color: var(--muted);
-  margin-bottom: 14px;
-}
-
-.about-points {
-  display: grid;
-  gap: 16px;
-}
-
-.about-point {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 15px;
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-}
-
-.point-icon {
-  width: 43px;
-  height: 43px;
-  background: #eff6ff;
-  color: var(--primary);
-  border-radius: 10px;
-  display: grid;
-  place-items: center;
-  font-size: 20px;
-}
-
-.about-point strong {
-  color: var(--secondary);
-  display: block;
-  font-size: 14px;
-}
-
-.about-point small {
-  color: var(--muted);
-}
-
-/* SKILLS */
-
-.skills-section {
-  background: var(--light);
-}
-
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 20px;
-}
-
-.skill-card {
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 15px;
-  padding: 25px;
-  transition: .3s;
-}
-
-.skill-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow);
-  border-color: #bfdbfe;
-}
-
-.skill-icon {
-  width: 49px;
-  height: 49px;
-  display: grid;
-  place-items: center;
-  border-radius: 12px;
-  background: #eff6ff;
-  font-size: 23px;
-  margin-bottom: 17px;
-}
-
-.skill-card h3 {
-  color: var(--secondary);
-  font-size: 17px;
-  margin-bottom: 8px;
-}
-
-.skill-card p {
-  font-size: 13px;
-  color: var(--muted);
-}
-
-/* SERVICES */
-
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 20px;
-}
-
-.service-card {
-  padding: 25px;
-  border: 1px solid var(--border);
-  border-radius: 15px;
-  transition: .3s;
-}
-
-.service-card:hover {
-  box-shadow: var(--shadow);
-  transform: translateY(-5px);
-}
-
-.service-card h3 {
-  color: var(--secondary);
-  margin: 13px 0 8px;
-  font-size: 17px;
-}
-
-.service-card p {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-/* TOOLS */
-
-.tools-section {
-  background: var(--light);
-}
-
-.tools-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 13px;
-}
-
-.tool {
-  padding: 12px 19px;
-  border: 1px solid var(--border);
-  background: white;
-  border-radius: 9px;
-  font-weight: 600;
-  font-size: 13px;
-  color: var(--secondary);
-  transition: .3s;
-}
-
-.tool:hover {
-  color: var(--primary);
-  border-color: var(--primary);
-}
-
-/* PROJECTS */
-
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 25px;
-}
-
-.project-card {
-  border: 1px solid var(--border);
-  border-radius: 17px;
-  overflow: hidden;
-  background: white;
-  transition: .3s;
-}
-
-.project-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow);
-}
-
-.project-visual {
-  height: 210px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-family: 'Manrope',sans-serif;
-  font-size: 29px;
-  font-weight: 800;
-  color: #1e40af;
-  background: linear-gradient(135deg,#dbeafe,#eff6ff);
-}
-
-.project-visual.pink {
-  background: linear-gradient(135deg,#fce7f3,#fff1f2);
-  color: #be185d;
-}
-
-.project-visual.purple {
-  background: linear-gradient(135deg,#ede9fe,#f5f3ff);
-  color: #6d28d9;
-}
-
-.project-visual.green {
-  background: linear-gradient(135deg,#d1fae5,#ecfdf5);
-  color: #047857;
-}
-
-.project-content {
-  padding: 25px;
-}
-
-.project-tag {
-  display: inline-block;
-  background: #eff6ff;
-  color: var(--primary);
-  font-size: 11px;
-  padding: 5px 10px;
-  border-radius: 20px;
-  font-weight: 700;
-  margin-bottom: 12px;
-}
-
-.project-content h3 {
-  color: var(--secondary);
-  font-size: 19px;
-  margin-bottom: 9px;
-}
-
-.project-content p {
-  font-size: 13px;
-  color: var(--muted);
-  margin-bottom: 15px;
-}
-
-.project-link {
-  font-size: 13px;
-  color: var(--primary);
-  font-weight: 700;
-}
-
-/* PROCESS */
-
-.process-section {
-  background: var(--light);
-}
-
-.process-grid {
-  display: grid;
-  grid-template-columns: repeat(4,1fr);
-  gap: 18px;
-}
-
-.process-card {
-  padding: 24px;
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-}
-
-.process-number {
-  font-size: 30px;
-  font-weight: 800;
-  color: #bfdbfe;
-  margin-bottom: 12px;
-}
-
-.process-card h3 {
-  color: var(--secondary);
-  font-size: 16px;
-  margin-bottom: 7px;
-}
-
-.process-card p {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-/* CONTACT */
-
-.contact-box {
-  background: linear-gradient(120deg,#1d4ed8,#2563eb,#3b82f6);
-  border-radius: 22px;
-  padding: 65px 30px;
-  text-align: center;
-  color: white;
-}
-
-.contact-box .section-label {
-  color: #bfdbfe;
-}
-
-.contact-box h2 {
-  font-family: 'Manrope',sans-serif;
-  font-size: clamp(28px,4vw,43px);
-  margin-bottom: 15px;
-}
-
-.contact-box p {
-  color: #dbeafe;
-  max-width: 600px;
-  margin: 0 auto 25px;
-}
-
-.contact-box .btn {
-  background: white;
-  color: var(--primary);
-}
-
-.contact-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 25px;
-  margin-top: 30px;
-}
-
-.contact-links a {
-  color: white;
-  font-size: 13px;
-  font-weight: 600;
-}
-
-/* FOOTER */
-
-footer {
-  padding: 25px 0;
-  text-align: center;
-  border-top: 1px solid var(--border);
-  color: var(--muted);
-  font-size: 13px;
-}
-
-footer strong {
-  color: var(--secondary);
-}
-
-/* RESPONSIVE */
-
-@media(max-width:900px) {
-  .hero-grid {
-    grid-template-columns: 1fr  .8fr;
-    gap: 25px;
-  }
-
-  .skills-grid,.services-grid {
-    grid-template-columns: repeat(2,1fr);
-  }
-
-  .process-grid {
-    grid-template-columns: repeat(2,1fr);
-  }
-}
-
-@media(max-width:700px) {
-  section {
-    padding: 65px 0;
-  }
-
-  .menu-btn {
-    display: block;
-  }
-
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 76px;
-    left: 0;
-    width: 100%;
-    background: white;
-    padding: 25px 5%;
-    border-bottom: 1px solid var(--border);
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-  }
-
-  .nav-links.active {
-    display: flex;
-  }
-
-  .hero {
-    padding: 70px 0;
-  }
-
-  .hero-grid,.about-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .hero h1 {
-    letter-spacing: -1px;
-  }
-
-  .profile-card {
-    max-width: 400px;
-    margin: auto;
-    width: 100%;
-  }
-
-  .profile-visual {
-    height: 240px;
-  }
-
-  .skills-grid,.services-grid,.projects-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .process-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .about-box {
-    padding: 25px;
-  }
-}
-
-@media(max-width:420px) {
-  .process-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-buttons .btn {
-    width: 100%;
-  }
-
-  .contact-box {
-    padding: 45px 20px;
-  }
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+:root{--bg:#080b18;--card:#12172c;--purple:#a77cff;--blue:#61adff;--muted:#aab1c9}
+body{background:var(--bg);color:#fff;font-family:'DM Sans',sans-serif;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1150px;margin:auto}
+nav{position:sticky;top:0;z-index:20;background:#090c1bed;backdrop-filter:blur(15px);border-bottom:1px solid #ffffff15}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font:700 27px 'Space Grotesk';background:linear-gradient(90deg,#b78cff,#61adff);color:transparent;background-clip:text}
+.navlinks{display:flex;gap:25px}
+.navlinks a{font-size:13px;color:var(--muted);transition:.3s}
+.navlinks a:hover{color:#fff}
+.btn{display:inline-block;padding:13px 23px;border-radius:9px;font-weight:700;font-size:14px;transition:.3s}
+.btn:hover{transform:translateY(-4px)}
+.primary{background:linear-gradient(100deg,#8959f7,#448ff9);box-shadow:0 8px 30px #754eea40}
+.secondary{border:1px solid #ffffff35}
+.hero{min-height:680px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 25%,#7140b73d,transparent 42%),radial-gradient(ellipse at 10% 85%,#1675a63b,transparent 40%)}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:50px;align-items:center;padding:100px 0}
+.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b99aff;font-weight:700}
+h1{font:700 clamp(46px,6vw,76px)/1.1 'Space Grotesk';margin:20px 0}
+.gradient{background:linear-gradient(90deg,#bd91ff,#62b9ff);background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:590px;margin-bottom:28px}
+.buttons{display:flex;gap:13px;flex-wrap:wrap}
+.profile{padding:36px 25px;text-align:center;border-radius:25px;background:linear-gradient(145deg,#202649,#11152a);border:1px solid #ffffff22;box-shadow:0 25px 70px #0008}
+.avatar{height:125px;width:125px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;background:linear-gradient(135deg,#a77cff,#489bff);font:700 42px 'Space Grotesk';border:5px solid #ffffff25}
+.profile h3{font:700 23px 'Space Grotesk'}
+.profile p{font-size:12px;margin:8px auto 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:25px}
+.stat{background:#ffffff0b;border-radius:10px;padding:12px 4px}
+.stat strong{display:block;color:#c3a8ff;font-size:16px}
+.stat span{font-size:10px;color:var(--muted)}
+section{padding:90px 0}
+.heading{text-align:center;margin-bottom:45px}
+.heading h2{font:700 clamp(32px,4vw,45px) 'Space Grotesk';margin:10px 0}
+.heading p{font-size:14px;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.box{padding:30px;border-radius:18px;background:linear-gradient(145deg,#1a2040,#11152a);border:1px solid #ffffff17}
+.box h3{font:600 24px 'Space Grotesk';margin-bottom:15px}
+.box p{font-size:14px;color:var(--muted);margin-bottom:13px}
+.info{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid #ffffff17;font-size:13px}
+.info span:last-child{color:#bd9cff;text-align:right}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill{padding:25px;background:var(--card);border:1px solid #ffffff16;border-radius:17px;transition:.3s}
+.skill:hover,.project:hover{transform:translateY(-7px);border-color:#a77cff}
+.icon{height:48px;width:48px;display:grid;place-items:center;border-radius:13px;background:#9364fa30;font-size:23px;margin-bottom:16px}
+.skill h3,.project h3{font:600 18px 'Space Grotesk';margin-bottom:8px}
+.skill p,.project p{font-size:13px;color:var(--muted)}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project{background:var(--card);border:1px solid #ffffff18;border-radius:17px;overflow:hidden;transition:.3s}
+.cover{height:165px;display:grid;place-items:center;text-align:center;font:700 25px 'Space Grotesk';padding:15px}
+.c1{background:linear-gradient(135deg,#56327f,#bd895c)}
+.c2{background:linear-gradient(135deg,#145b85,#4933a4)}
+.c3{background:linear-gradient(135deg,#14685e,#344c9c)}
+.project-info{padding:22px}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}
+.tags span{font-size:10px;padding:5px 9px;border-radius:5px;background:#9364fa25;color:#cbb6ff}
+.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.service{display:flex;gap:15px;padding:22px;border-radius:14px;background:linear-gradient(120deg,#1b203b,#11152a);border:1px solid #ffffff17}
+.service-icon{font-size:25px}
+.service h3{font-size:16px}
+.service p{font-size:12px;color:var(--muted)}
+.contact{padding:60px 25px;text-align:center;border:1px solid #ffffff20;border-radius:25px;background:radial-gradient(ellipse at top,#7141b95b,transparent 65%),#14182d}
+.contact h2{font:700 clamp(30px,4vw,43px) 'Space Grotesk';margin:15px 0}
+.contact p{color:var(--muted);margin-bottom:25px}
+footer{text-align:center;padding:25px;border-top:1px solid #ffffff15;color:var(--muted);font-size:12px}
+.reveal{animation:appear .9s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){
+.hero-grid{grid-template-columns:1fr;gap:35px}
+.profile{max-width:400px;width:100%;margin:auto}
+.skills-grid,.projects-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:550px){
+.nav{height:auto;min-height:75px;align-items:flex-start;padding:15px 0;gap:10px}
+.logo{font-size:21px}
+.navlinks{max-width:235px;display:flex;flex-wrap:wrap;gap:8px 14px}
+.navlinks a{font-size:10px}
+section{padding:65px 0}
+.about-grid,.skills-grid,.projects-grid,.service-grid{grid-template-columns:1fr}
+.hero-grid{padding:75px 0}
 }
 </style>
 </head>
-
 <body>
 
-<!-- NAVBAR -->
+<nav>
+<div class="container nav">
+<a class="logo" href="#home">ANSHIKA.</a>
+<div class="navlinks">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
 
-<header>
-  <div class="container">
-    <nav>
-      <a href="#home" class="logo">AB<span>.</span></a>
-
-      <button class="menu-btn" id="menuBtn"
-        aria-label="Open navigation" aria-expanded="false">☰</button>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact" class="nav-btn">Contact Me</a></li>
-      </ul>
-    </nav>
-  </div>
+<header class="hero" id="home">
+<div class="container hero-grid">
+<div class="reveal">
+<span class="eyebrow">Welcome to my creative world</span>
+<h1>Hi, I'm<br><span class="gradient">Anshika Bhadani</span></h1>
+<h2 style="font-size:21px;margin-bottom:15px">Digital Marketing Professional</h2>
+<p>I help brands grow their digital presence with smart marketing strategies, creative content, search engine optimization and performance advertising.</p>
+<div class="buttons">
+<a href="#projects" class="btn primary">Explore My Work ↗</a>
+<a href="#contact" class="btn secondary">Let's Connect</a>
+</div>
+</div>
+<div class="profile reveal">
+<div class="avatar">AB</div>
+<h3>Anshika Bhadani</h3>
+<p>Digital Marketing | Creative Strategy | Brand Growth</p>
+<div class="stats">
+<div class="stat"><strong>SEO</strong><span>Marketing</span></div>
+<div class="stat"><strong>Ads</strong><span>Advertising</span></div>
+<div class="stat"><strong>Creative</strong><span>Content</span></div>
+</div>
+</div>
+</div>
 </header>
 
-<!-- HERO -->
-
-<section class="hero" id="home">
-  <div class="container hero-grid">
-
-    <div>
-      <div class="available">
-        <span class="dot"></span>
-        DIGITAL MARKETING PORTFOLIO
-      </div>
-
-      <p class="section-label">HELLO, I'M</p>
-
-      <h1>Anshika <span>Bhadani</span></h1>
-
-      <h2 style="font-size:21px;color:#334155;margin-bottom:15px;">
-        Digital Marketer & Creative Strategist
-      </h2>
-
-      <p class="hero-text">
-        I am passionate about digital marketing, creative content
-        and building a strong online presence for brands.
-        I enjoy combining creativity, strategy and data to create
-        meaningful digital experiences.
-      </p>
-
-      <div class="hero-buttons">
-        <a href="#projects" class="btn btn-primary">Explore My Work →</a>
-        <a href="#contact" class="btn btn-outline">Let's Connect</a>
-      </div>
-
-      <p class="hero-note">
-        SEO • Social Media • Paid Advertising • Analytics
-      </p>
-    </div>
-
-    <div class="profile-card">
-      <div class="profile-visual">
-        <div class="initials">AB</div>
-      </div>
-
-      <div class="profile-caption">
-        <h3>Anshika Bhadani</h3>
-        <p>Digital Marketing Professional</p>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ABOUT -->
-
 <section id="about">
-  <div class="container about-grid">
-
-    <div>
-      <p class="section-label">GET TO KNOW ME</p>
-      <h2 class="section-title">About Me</h2>
-
-      <p style="color:#64748b;margin-bottom:18px;">
-        Hello! I'm Anshika Bhadani, a digital marketing enthusiast
-        interested in helping businesses grow their online presence.
-      </p>
-
-      <p style="color:#64748b;margin-bottom:18px;">
-        My areas of interest include Search Engine Optimization,
-        Social Media Marketing, Google Ads, Meta Ads and digital
-        content creation.
-      </p>
-
-      <p style="color:#64748b;">
-        I believe in continuous learning, creative thinking and
-        using data-driven insights to improve digital marketing
-        strategies.
-      </p>
-
-      <br>
-      <a href="#contact" class="btn btn-primary">Get In Touch →</a>
-    </div>
-
-    <div class="about-box">
-      <h3>What I Bring to the Table</h3>
-      <p>My focus is on learning, creating and delivering meaningful digital work.</p>
-
-      <div class="about-points">
-        <div class="about-point">
-          <div class="point-icon">🎯</div>
-          <div>
-            <strong>Strategic Thinking</strong>
-            <small>Planning marketing activities with clear objectives.</small>
-          </div>
-        </div>
-
-        <div class="about-point">
-          <div class="point-icon">💡</div>
-          <div>
-            <strong>Creative Approach</strong>
-            <small>Creating engaging ideas and digital content.</small>
-          </div>
-        </div>
-
-        <div class="about-point">
-          <div class="point-icon">📊</div>
-          <div>
-            <strong>Analytical Mindset</strong>
-            <small>Understanding campaign data and performance.</small>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
+<div class="container">
+<div class="heading"><span class="eyebrow">Get to know me</span><h2>About <span class="gradient">Me</span></h2><p>My professional introduction and interests.</p></div>
+<div class="about-grid">
+<div class="box">
+<h3>Creativity Meets Strategy</h3>
+<p>I'm Anshika Bhadani, a Digital Marketing Professional passionate about helping businesses build a strong online presence.</p>
+<p>I work across SEO, social media marketing, paid advertising, creative design, video editing and digital communication.</p>
+<p>My goal is to combine creativity, research and strategic thinking to create meaningful digital experiences.</p>
+</div>
+<div class="box">
+<h3>Professional Profile</h3>
+<div class="info"><span>Name</span><span>Anshika Bhadani</span></div>
+<div class="info"><span>Profession</span><span>Digital Marketing</span></div>
+<div class="info"><span>Specialization</span><span>SEO & Advertising</span></div>
+<div class="info"><span>Creative Skills</span><span>Design & Video</span></div>
+<div class="info"><span>Career Interest</span><span>Digital Growth</span></div>
+</div>
+</div>
+</div>
 </section>
 
-<!-- SKILLS -->
-
-<section class="skills-section" id="skills">
-  <div class="container">
-
-    <p class="section-label">MY EXPERTISE</p>
-    <h2 class="section-title">Skills & Knowledge</h2>
-    <p class="section-desc">
-      A combination of marketing, analytical and creative skills
-      to support digital growth.
-    </p>
-
-    <div class="skills-grid">
-
-      <div class="skill-card">
-        <div class="skill-icon">🔎</div>
-        <h3>Search Engine Optimization</h3>
-        <p>Keyword research, on-page SEO, off-page SEO and technical SEO fundamentals.</p>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">📱</div>
-        <h3>Social Media Marketing</h3>
-        <p>Social media strategy, content calendars, page management and engagement.</p>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">📣</div>
-        <h3>Meta Ads</h3>
-        <p>Campaign planning, audience targeting, lead generation and ad creatives.</p>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">🔍</div>
-        <h3>Google Ads</h3>
-        <p>Search, Display and Video campaign planning and optimization fundamentals.</p>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">📊</div>
-        <h3>Google Analytics</h3>
-        <p>Website traffic analysis, reporting and performance measurement.</p>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">🎬</div>
-        <h3>Video Editing</h3>
-        <p>Editing short-form videos and creating engaging visual content.</p>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">🎨</div>
-        <h3>Photoshop</h3>
-        <p>Basic graphic design, image editing and creative assets.</p>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">✉️</div>
-        <h3>Email Marketing</h3>
-        <p>Email campaigns, communication and marketing content planning.</p>
-      </div>
-
-      <div class="skill-card">
-        <div class="skill-icon">💬</div>
-        <h3>WhatsApp Marketing</h3>
-        <p>Customer communication, promotional messaging and engagement.</p>
-      </div>
-
-    </div>
-  </div>
+<section id="skills">
+<div class="container">
+<div class="heading"><span class="eyebrow">What I do</span><h2>My <span class="gradient">Expertise</span></h2><p>Digital marketing skills and creative capabilities.</p></div>
+<div class="skills-grid">
+<div class="skill"><div class="icon">🔎</div><h3>Search Engine Optimization</h3><p>Keyword research, on-page SEO, off-page SEO and website optimization.</p></div>
+<div class="skill"><div class="icon">📱</div><h3>Social Media Marketing</h3><p>Social media management, page optimization and audience engagement.</p></div>
+<div class="skill"><div class="icon">🎯</div><h3>Meta Ads</h3><p>Facebook and Instagram ads, campaign planning and lead generation.</p></div>
+<div class="skill"><div class="icon">📈</div><h3>Google Ads</h3><p>Search campaigns, keyword targeting and advertising management.</p></div>
+<div class="skill"><div class="icon">📊</div><h3>Google Analytics</h3><p>Website traffic analysis and digital performance monitoring.</p></div>
+<div class="skill"><div class="icon">🎬</div><h3>Video Editing</h3><p>Short-form videos, promotional reels and creative editing.</p></div>
+<div class="skill"><div class="icon">🎨</div><h3>Photoshop</h3><p>Graphic design, creative visuals and marketing creatives.</p></div>
+<div class="skill"><div class="icon">✉️</div><h3>Email Marketing</h3><p>Email content, promotional communication and campaigns.</p></div>
+<div class="skill"><div class="icon">💬</div><h3>WhatsApp Marketing</h3><p>Business messaging, customer engagement and promotions.</p></div>
+<div class="skill"><div class="icon">🗓️</div><h3>Content Planning</h3><p>Content calendars, campaign ideas and social media strategy.</p></div>
+</div>
+</div>
 </section>
 
-<!-- SERVICES -->
+<section id="projects">
+<div class="container">
+<div class="heading"><span class="eyebrow">Selected work</span><h2>Featured <span class="gradient">Projects</span></h2><p>Some of the brands and websites I have worked on.</p></div>
+<div class="projects-grid">
+<div class="project">
+<div class="cover c1">Gupta Furniture</div>
+<div class="project-info"><h3>Furniture Brand Marketing</h3><p>Website development, SEO activities, social media content and YouTube marketing.</p><div class="tags"><span>SEO</span><span>Social Media</span><span>YouTube</span></div></div>
+</div>
+<div class="project">
+<div class="cover c2">Future Multimedia</div>
+<div class="project-info"><h3>Digital Education Marketing</h3><p>SEO content, backlink activities, website pages and marketing creatives.</p><div class="tags"><span>SEO</span><span>Content</span><span>Backlinks</span></div></div>
+</div>
+<div class="project">
+<div class="cover c3">English Savviness</div>
+<div class="project-info"><h3>Website & Digital Presence</h3><p>Website building and digital marketing activities for an educational website.</p><div class="tags"><span>Website</span><span>Digital Marketing</span></div></div>
+</div>
+</div>
+</div>
+</section>
 
 <section id="services">
-  <div class="container">
-
-    <p class="section-label">WHAT I CAN DO</p>
-    <h2 class="section-title">My Services</h2>
-    <p class="section-desc">
-      Digital marketing activities that help businesses
-      connect with their target audience.
-    </p>
-
-    <div class="services-grid">
-
-      <div class="service-card">
-        <div class="skill-icon">🚀</div>
-        <h3>SEO Optimization</h3>
-        <p>Improving website visibility through keyword research and SEO practices.</p>
-      </div>
-
-      <div class="service-card">
-        <div class="skill-icon">📲</div>
-        <h3>Social Media Management</h3>
-        <p>Content planning, social media calendars and audience engagement.</p>
-      </div>
-
-      <div class="service-card">
-        <div class="skill-icon">🎯</div>
-        <h3>Paid Advertising</h3>
-        <p>Planning advertising campaigns for Google and Meta platforms.</p>
-      </div>
-
-      <div class="service-card">
-        <div class="skill-icon">📈</div>
-        <h3>Analytics & Reporting</h3>
-        <p>Monitoring key metrics and preparing performance reports.</p>
-      </div>
-
-      <div class="service-card">
-        <div class="skill-icon">🎥</div>
-        <h3>Creative Content</h3>
-        <p>Creating visual content, graphics and short-form videos.</p>
-      </div>
-
-      <div class="service-card">
-        <div class="skill-icon">📝</div>
-        <h3>Content Planning</h3>
-        <p>Developing content ideas and structured publishing plans.</p>
-      </div>
-
-    </div>
-  </div>
+<div class="container">
+<div class="heading"><span class="eyebrow">What I offer</span><h2>My <span class="gradient">Services</span></h2><p>Creative and strategic digital solutions.</p></div>
+<div class="service-grid">
+<div class="service"><span class="service-icon">🚀</span><div><h3>SEO Services</h3><p>Improve website visibility and organic search presence.</p></div></div>
+<div class="service"><span class="service-icon">📢</span><div><h3>Paid Advertising</h3><p>Google Ads and Meta Ads campaign management.</p></div></div>
+<div class="service"><span class="service-icon">📱</span><div><h3>Social Media Management</h3><p>Social media strategy, planning and content management.</p></div></div>
+<div class="service"><span class="service-icon">🎨</span><div><h3>Creative Designing</h3><p>Marketing graphics, Photoshop and visual content.</p></div></div>
+<div class="service"><span class="service-icon">🎬</span><div><h3>Video Editing</h3><p>Promotional videos and engaging social media reels.</p></div></div>
+<div class="service"><span class="service-icon">✉️</span><div><h3>Email & WhatsApp Marketing</h3><p>Business communication and customer engagement.</p></div></div>
+</div>
+</div>
 </section>
 
-<!-- TOOLS -->
+<section id="contact">
+<div class="container">
+<div class="contact">
+<span class="eyebrow">Let's work together</span>
+<h2>Have a Project in <span class="gradient">Mind?</span></h2>
+<p>I'm open to professional opportunities, collaborations and creative projects.</p>
+<a class="btn primary" href="mailto:YOUR_EMAIL@gmail.com">Contact Me ↗</a>
+</div>
+</div>
+</section>
 
-<section class="tools-section">
-  <div class="container">
+<footer>
+<p>© 2026 Anshika Bhadani | Digital Marketing Portfolio</p>
+<p>Designed with creativity and passion.</p>
+</footer>
 
-    <p class="section-label">MY DIGITAL TOOLKIT</p>
-    <h2 class="section-title">Tools & Platforms</h2>
-    <p class="section-desc">
-      Platforms and tools I have learned and explored.
-    </p>
-
-    <div class="tools-list">
-      <span class="tool">Google Search Console</span>
-      <span class="tool">Google Analytics 4</span>
-      <span class="tool">Google Ads</span>
-      <span class="tool">Meta Ads Manager</span>
-      <span class="tool">Google Keyword Planner</span>
-      <span class="tool">WordPress</span>
-      <span class="t
+</body>
+</html>
