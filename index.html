@@ -1,165 +1,1022 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anshika Bhadani | Digital Marketing Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<title>Anshika Bhadani | Digital Marketing Portfolio</title>
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f6fa;
-            color: #222;
-            line-height: 1.6;
-        }
+<meta name="description" content="Anshika Bhadani's professional digital marketing portfolio showcasing SEO, social media marketing, Google Ads, Meta Ads, analytics and creative skills.">
 
-        header {
-            background: #17152d;
-            color: white;
-            text-align: center;
-            padding: 65px 20px;
-        }
+<meta name="theme-color" content="#ffffff">
 
-        header h1 {
-            font-size: 38px;
-        }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-        header p {
-            margin: 12px 0;
-            color: #d7d2ff;
-        }
+<style>
+:root {
+  --primary: #2563eb;
+  --secondary: #0f172a;
+  --text: #334155;
+  --muted: #64748b;
+  --light: #f5f8ff;
+  --white: #ffffff;
+  --border: #e5eaf3;
+  --shadow: 0 15px 45px rgba(30, 64, 175, .08);
+}
 
-        nav {
-            background: #282449;
-            padding: 15px;
-            text-align: center;
-        }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-        }
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.7;
+}
 
-        section {
-            max-width: 950px;
-            margin: 30px auto;
-            padding: 30px 20px;
-            background: white;
-            border-radius: 12px;
-        }
+a {
+  text-decoration: none;
+  color: inherit;
+}
 
-        h2 {
-            color: #5142a5;
-            margin-bottom: 15px;
-        }
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
 
-        .skills {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-            gap: 12px;
-        }
+section {
+  padding: 90px 0;
+  scroll-margin-top: 80px;
+}
 
-        .skills div, .project {
-            background: #f0efff;
-            padding: 15px;
-            border-radius: 8px;
-            text-align: center;
-        }
+.section-label {
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
 
-        .project {
-            margin: 12px 0;
-            text-align: left;
-        }
+.section-title {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(29px, 4vw, 42px);
+  color: var(--secondary);
+  line-height: 1.25;
+  margin-bottom: 15px;
+}
 
-        footer {
-            background: #17152d;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
+.section-desc {
+  max-width: 650px;
+  color: var(--muted);
+  margin-bottom: 42px;
+}
 
-        a {
-            color: #5142a5;
-        }
+/* NAVBAR */
 
-        footer a {
-            color: white;
-        }
-    </style>
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--border);
+}
+
+nav {
+  min-height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Manrope', sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  color: var(--secondary);
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.nav-btn {
+  background: var(--primary);
+  color: white !important;
+  padding: 11px 19px;
+  border-radius: 8px;
+}
+
+.menu-btn {
+  display: none;
+  border: 0;
+  background: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: var(--secondary);
+}
+
+/* BUTTONS */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 23px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 8px 20px rgba(37,99,235,.18);
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 1px solid #cbd5e1;
+  color: var(--secondary);
+  background: white;
+}
+
+.btn-outline:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: translateY(-3px);
+}
+
+/* HERO */
+
+.hero {
+  padding: 100px 0 90px;
+  background:
+    radial-gradient(circle at 85% 20%, #e0ebff 0, transparent 32%),
+    linear-gradient(135deg, #ffffff, #f5f8ff);
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.available {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: #ecfdf5;
+  color: #047857;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+}
+
+.hero h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(39px, 5.5vw, 66px);
+  line-height: 1.13;
+  color: var(--secondary);
+  letter-spacing: -2px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: var(--primary);
+}
+
+.hero-text {
+  font-size: 17px;
+  max-width: 570px;
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.hero-note {
+  margin-top: 35px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.profile-card {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 25px;
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  position: relative;
+}
+
+.profile-visual {
+  height: 300px;
+  border-radius: 16px;
+  background: linear-gradient(145deg,#dbeafe,#eff6ff,#e0e7ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.initials {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#2563eb,#60a5fa);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Manrope',sans-serif;
+  font-size: 52px;
+  font-weight: 800;
+  box-shadow: 0 20px 50px rgba(37,99,235,.25);
+}
+
+.profile-caption {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.profile-caption h3 {
+  color: var(--secondary);
+  font-size: 19px;
+}
+
+.profile-caption p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-box {
+  background: var(--light);
+  padding: 35px;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+}
+
+.about-box h3 {
+  color: var(--secondary);
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+.about-box p {
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.about-points {
+  display: grid;
+  gap: 16px;
+}
+
+.about-point {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.point-icon {
+  width: 43px;
+  height: 43px;
+  background: #eff6ff;
+  color: var(--primary);
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+}
+
+.about-point strong {
+  color: var(--secondary);
+  display: block;
+  font-size: 14px;
+}
+
+.about-point small {
+  color: var(--muted);
+}
+
+/* SKILLS */
+
+.skills-section {
+  background: var(--light);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 25px;
+  transition: .3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+  border-color: #bfdbfe;
+}
+
+.skill-icon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #eff6ff;
+  font-size: 23px;
+  margin-bottom: 17px;
+}
+
+.skill-card h3 {
+  color: var(--secondary);
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.skill-card p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* SERVICES */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.service-card {
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  transition: .3s;
+}
+
+.service-card:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-5px);
+}
+
+.service-card h3 {
+  color: var(--secondary);
+  margin: 13px 0 8px;
+  font-size: 17px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* TOOLS */
+
+.tools-section {
+  background: var(--light);
+}
+
+.tools-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.tool {
+  padding: 12px 19px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 9px;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--secondary);
+  transition: .3s;
+}
+
+.tool:hover {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+/* PROJECTS */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 25px;
+}
+
+.project-card {
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  overflow: hidden;
+  background: white;
+  transition: .3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.project-visual {
+  height: 210px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Manrope',sans-serif;
+  font-size: 29px;
+  font-weight: 800;
+  color: #1e40af;
+  background: linear-gradient(135deg,#dbeafe,#eff6ff);
+}
+
+.project-visual.pink {
+  background: linear-gradient(135deg,#fce7f3,#fff1f2);
+  color: #be185d;
+}
+
+.project-visual.purple {
+  background: linear-gradient(135deg,#ede9fe,#f5f3ff);
+  color: #6d28d9;
+}
+
+.project-visual.green {
+  background: linear-gradient(135deg,#d1fae5,#ecfdf5);
+  color: #047857;
+}
+
+.project-content {
+  padding: 25px;
+}
+
+.project-tag {
+  display: inline-block;
+  background: #eff6ff;
+  color: var(--primary);
+  font-size: 11px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.project-content h3 {
+  color: var(--secondary);
+  font-size: 19px;
+  margin-bottom: 9px;
+}
+
+.project-content p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.project-link {
+  font-size: 13px;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* PROCESS */
+
+.process-section {
+  background: var(--light);
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 18px;
+}
+
+.process-card {
+  padding: 24px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.process-number {
+  font-size: 30px;
+  font-weight: 800;
+  color: #bfdbfe;
+  margin-bottom: 12px;
+}
+
+.process-card h3 {
+  color: var(--secondary);
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.process-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact-box {
+  background: linear-gradient(120deg,#1d4ed8,#2563eb,#3b82f6);
+  border-radius: 22px;
+  padding: 65px 30px;
+  text-align: center;
+  color: white;
+}
+
+.contact-box .section-label {
+  color: #bfdbfe;
+}
+
+.contact-box h2 {
+  font-family: 'Manrope',sans-serif;
+  font-size: clamp(28px,4vw,43px);
+  margin-bottom: 15px;
+}
+
+.contact-box p {
+  color: #dbeafe;
+  max-width: 600px;
+  margin: 0 auto 25px;
+}
+
+.contact-box .btn {
+  background: white;
+  color: var(--primary);
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.contact-links a {
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 25px 0;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+footer strong {
+  color: var(--secondary);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+  .hero-grid {
+    grid-template-columns: 1fr  .8fr;
+    gap: 25px;
+  }
+
+  .skills-grid,.services-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:700px) {
+  section {
+    padding: 65px 0;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 25px 5%;
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero {
+    padding: 70px 0;
+  }
+
+  .hero-grid,.about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .profile-card {
+    max-width: 400px;
+    margin: auto;
+    width: 100%;
+  }
+
+  .profile-visual {
+    height: 240px;
+  }
+
+  .skills-grid,.services-grid,.projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-box {
+    padding: 25px;
+  }
+}
+
+@media(max-width:420px) {
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .contact-box {
+    padding: 45px 20px;
+  }
+}
+</style>
 </head>
 
 <body>
 
+<!-- NAVBAR -->
+
 <header>
-    <h1>Anshika Bhadani</h1>
-    <p>Digital Marketing Professional</p>
-    <p>SEO | Social Media | Google Ads | Meta Ads</p>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo">AB<span>.</span></a>
+
+      <button class="menu-btn" id="menuBtn"
+        aria-label="Open navigation" aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-btn">Contact Me</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
 
-<nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-</nav>
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div>
+      <div class="available">
+        <span class="dot"></span>
+        DIGITAL MARKETING PORTFOLIO
+      </div>
+
+      <p class="section-label">HELLO, I'M</p>
+
+      <h1>Anshika <span>Bhadani</span></h1>
+
+      <h2 style="font-size:21px;color:#334155;margin-bottom:15px;">
+        Digital Marketer & Creative Strategist
+      </h2>
+
+      <p class="hero-text">
+        I am passionate about digital marketing, creative content
+        and building a strong online presence for brands.
+        I enjoy combining creativity, strategy and data to create
+        meaningful digital experiences.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">Explore My Work →</a>
+        <a href="#contact" class="btn btn-outline">Let's Connect</a>
+      </div>
+
+      <p class="hero-note">
+        SEO • Social Media • Paid Advertising • Analytics
+      </p>
+    </div>
+
+    <div class="profile-card">
+      <div class="profile-visual">
+        <div class="initials">AB</div>
+      </div>
+
+      <div class="profile-caption">
+        <h3>Anshika Bhadani</h3>
+        <p>Digital Marketing Professional</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
 
 <section id="about">
-    <h2>About Me</h2>
-    <p>
-        Hello! I am Anshika Bhadani, a Digital Marketing learner
-        passionate about online marketing, brand growth and
-        creating engaging digital experiences.
-        I have knowledge of SEO, Social Media Marketing,
-        Paid Advertising and Content Planning.
+  <div class="container about-grid">
+
+    <div>
+      <p class="section-label">GET TO KNOW ME</p>
+      <h2 class="section-title">About Me</h2>
+
+      <p style="color:#64748b;margin-bottom:18px;">
+        Hello! I'm Anshika Bhadani, a digital marketing enthusiast
+        interested in helping businesses grow their online presence.
+      </p>
+
+      <p style="color:#64748b;margin-bottom:18px;">
+        My areas of interest include Search Engine Optimization,
+        Social Media Marketing, Google Ads, Meta Ads and digital
+        content creation.
+      </p>
+
+      <p style="color:#64748b;">
+        I believe in continuous learning, creative thinking and
+        using data-driven insights to improve digital marketing
+        strategies.
+      </p>
+
+      <br>
+      <a href="#contact" class="btn btn-primary">Get In Touch →</a>
+    </div>
+
+    <div class="about-box">
+      <h3>What I Bring to the Table</h3>
+      <p>My focus is on learning, creating and delivering meaningful digital work.</p>
+
+      <div class="about-points">
+        <div class="about-point">
+          <div class="point-icon">🎯</div>
+          <div>
+            <strong>Strategic Thinking</strong>
+            <small>Planning marketing activities with clear objectives.</small>
+          </div>
+        </div>
+
+        <div class="about-point">
+          <div class="point-icon">💡</div>
+          <div>
+            <strong>Creative Approach</strong>
+            <small>Creating engaging ideas and digital content.</small>
+          </div>
+        </div>
+
+        <div class="about-point">
+          <div class="point-icon">📊</div>
+          <div>
+            <strong>Analytical Mindset</strong>
+            <small>Understanding campaign data and performance.</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+
+<section class="skills-section" id="skills">
+  <div class="container">
+
+    <p class="section-label">MY EXPERTISE</p>
+    <h2 class="section-title">Skills & Knowledge</h2>
+    <p class="section-desc">
+      A combination of marketing, analytical and creative skills
+      to support digital growth.
     </p>
-</section>
 
-<section id="skills">
-    <h2>My Skills</h2>
-    <div class="skills">
-        <div>SEO</div>
-        <div>Social Media Marketing</div>
-        <div>Meta Ads</div>
-        <div>Google Ads</div>
-        <div>Google Analytics</div>
-        <div>Video Editing</div>
-        <div>Photoshop</div>
-        <div>Email Marketing</div>
-        <div>WhatsApp Marketing</div>
-        <div>Content Planning</div>
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-icon">🔎</div>
+        <h3>Search Engine Optimization</h3>
+        <p>Keyword research, on-page SEO, off-page SEO and technical SEO fundamentals.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">📱</div>
+        <h3>Social Media Marketing</h3>
+        <p>Social media strategy, content calendars, page management and engagement.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">📣</div>
+        <h3>Meta Ads</h3>
+        <p>Campaign planning, audience targeting, lead generation and ad creatives.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🔍</div>
+        <h3>Google Ads</h3>
+        <p>Search, Display and Video campaign planning and optimization fundamentals.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">📊</div>
+        <h3>Google Analytics</h3>
+        <p>Website traffic analysis, reporting and performance measurement.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🎬</div>
+        <h3>Video Editing</h3>
+        <p>Editing short-form videos and creating engaging visual content.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🎨</div>
+        <h3>Photoshop</h3>
+        <p>Basic graphic design, image editing and creative assets.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">✉️</div>
+        <h3>Email Marketing</h3>
+        <p>Email campaigns, communication and marketing content planning.</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">💬</div>
+        <h3>WhatsApp Marketing</h3>
+        <p>Customer communication, promotional messaging and engagement.</p>
+      </div>
+
     </div>
+  </div>
 </section>
 
-<section id="projects">
-    <h2>My Projects</h2>
+<!-- SERVICES -->
 
-    <div class="project">
-        <h3>Gupta Furniture</h3>
-        <p>Website development and SEO practice project.</p>
+<section id="services">
+  <div class="container">
+
+    <p class="section-label">WHAT I CAN DO</p>
+    <h2 class="section-title">My Services</h2>
+    <p class="section-desc">
+      Digital marketing activities that help businesses
+      connect with their target audience.
+    </p>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="skill-icon">🚀</div>
+        <h3>SEO Optimization</h3>
+        <p>Improving website visibility through keyword research and SEO practices.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="skill-icon">📲</div>
+        <h3>Social Media Management</h3>
+        <p>Content planning, social media calendars and audience engagement.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="skill-icon">🎯</div>
+        <h3>Paid Advertising</h3>
+        <p>Planning advertising campaigns for Google and Meta platforms.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="skill-icon">📈</div>
+        <h3>Analytics & Reporting</h3>
+        <p>Monitoring key metrics and preparing performance reports.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="skill-icon">🎥</div>
+        <h3>Creative Content</h3>
+        <p>Creating visual content, graphics and short-form videos.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="skill-icon">📝</div>
+        <h3>Content Planning</h3>
+        <p>Developing content ideas and structured publishing plans.</p>
+      </div>
+
     </div>
-
-    <div class="project">
-        <h3>Bake & Bliss Bakery</h3>
-        <p>Social media marketing and content creation practice.</p>
-    </div>
+  </div>
 </section>
 
-<section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: your-email@example.com</p>
-    <p>LinkedIn: Add your LinkedIn profile link here.</p>
-</section>
+<!-- TOOLS -->
 
-<footer>
-    <p>© 2026 Anshika Bhadani | Digital Marketing Portfolio</p>
-</footer>
+<section class="tools-section">
+  <div class="container">
 
-</body>
-</html>
+    <p class="section-label">MY DIGITAL TOOLKIT</p>
+    <h2 class="section-title">Tools & Platforms</h2>
+    <p class="section-desc">
+      Platforms and tools I have learned and explored.
+    </p>
+
+    <div class="tools-list">
+      <span class="tool">Google Search Console</span>
+      <span class="tool">Google Analytics 4</span>
+      <span class="tool">Google Ads</span>
+      <span class="tool">Meta Ads Manager</span>
+      <span class="tool">Google Keyword Planner</span>
+      <span class="tool">WordPress</span>
+      <span class="t
