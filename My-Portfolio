@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anshika Bhadani | Digital Marketing Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f6fa;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #17152d;
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+        }
+
+        header p {
+            margin: 12px 0;
+            color: #d7d2ff;
+        }
+
+        nav {
+            background: #282449;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        section {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 30px 20px;
+            background: white;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #5142a5;
+            margin-bottom: 15px;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 12px;
+        }
+
+        .skills div, .project {
+            background: #f0efff;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .project {
+            margin: 12px 0;
+            text-align: left;
+        }
+
+        footer {
+            background: #17152d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        a {
+            color: #5142a5;
+        }
+
+        footer a {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Anshika Bhadani</h1>
+    <p>Digital Marketing Professional</p>
+    <p>SEO | Social Media | Google Ads | Meta Ads</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I am Anshika Bhadani, a Digital Marketing learner
+        passionate about online marketing, brand growth and
+        creating engaging digital experiences.
+        I have knowledge of SEO, Social Media Marketing,
+        Paid Advertising and Content Planning.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <div>SEO</div>
+        <div>Social Media Marketing</div>
+        <div>Meta Ads</div>
+        <div>Google Ads</div>
+        <div>Google Analytics</div>
+        <div>Video Editing</div>
+        <div>Photoshop</div>
+        <div>Email Marketing</div>
+        <div>WhatsApp Marketing</div>
+        <div>Content Planning</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+        <h3>Gupta Furniture</h3>
+        <p>Website development and SEO practice project.</p>
+    </div>
+
+    <div class="project">
+        <h3>Bake & Bliss Bakery</h3>
+        <p>Social media marketing and content creation practice.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: your-email@example.com</p>
+    <p>LinkedIn: Add your LinkedIn profile link here.</p>
+</section>
+
+<footer>
+    <p>© 2026 Anshika Bhadani | Digital Marketing Portfolio</p>
+</footer>
+
+</body>
+</html>
